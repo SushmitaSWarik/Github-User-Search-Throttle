@@ -1,0 +1,101 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* PAGE */
+body {
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  color: #fff;
+  padding: 50px;
+}
+
+/* CONTAINER */
+.container {
+  background: #ffffff;
+  color: #333;
+  width: 380px;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.35);
+}
+
+/* TITLE */
+.container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #24292e;
+}
+
+/* INPUT */
+#searchInput {
+  width: 100%;
+  padding: 12px 14px;
+  font-size: 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+  transition: 0.3s;
+}
+
+#searchInput:focus {
+  border-color: #0366d6;
+  box-shadow: 0 0 0 2px rgba(3, 102, 214, 0.2);
+}
+
+/* RESULT LIST */
+#result {
+  list-style: none;
+  margin-top: 20px;
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+/* USER ITEM */
+#result li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px;
+  margin-bottom: 8px;
+  background: #f6f8fa;
+  border-radius: 8px;
+  transition: 0.2s;
+}
+
+#result li:hover {
+  background: #eaeef2;
+}
+
+/* AVATAR */
+#result img {
+  border-radius: 50%;
+}
+
+/* USER LINK */
+#result a {
+  text-decoration: none;
+  color: #0366d6;
+  font-weight: 500;
+}
+
+#result a:hover {
+  text-decoration: underline;
+}
+
+/* SCROLLBAR (optional) */
+#result::-webkit-scrollbar {
+  width: 6px;
+}
+
+#result::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 10px;
+}
